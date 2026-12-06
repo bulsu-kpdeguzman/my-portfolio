@@ -21,7 +21,7 @@ const stats = [
   { label: "competition placements", value: "3", href: "/credentials" },
   { label: "professional certificates", value: "2", href: "/credentials" },
   {
-    label: "capstone — BJMP Region III",
+    label: "live system — BJMP Region III",
     value: "1",
     href: "/work/easecert",
   },
@@ -35,7 +35,7 @@ export default function Home() {
     "@type": "ProfilePage",
     "@id": `${site.url}/#profilepage`,
     url: site.url,
-    name: `${site.fullName} | Full-Stack Developer`,
+    name: `${site.fullName} — AI Software Engineer`,
     dateModified: site.updatedAt,
     mainEntity: { "@id": `${site.url}/#person` },
   };

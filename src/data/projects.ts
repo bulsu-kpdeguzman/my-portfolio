@@ -62,7 +62,7 @@ export const projects: Project[] = [
     name: "EaseCert",
     category: "Capstone",
     tagline:
-      "A web-based document issuance and appointment management system for BJMP Region III.",
+      "A web-based document issuance and appointment management system now utilized across BJMP Region III.",
     year: "2026",
     stack: [
       "React.js",
@@ -77,7 +77,7 @@ export const projects: Project[] = [
     status: "shipped",
     externalUrl: "https://www.easecert.website/",
     overview:
-      "A full-stack document issuance and appointment management system developed for BJMP Region III. EaseCert digitizes document requests, appointment scheduling, and administrative workflows, providing a centralized platform that makes the issuance process more organized and efficient.",
+      "A full-stack document issuance and appointment management system developed for and now utilized across the entire BJMP Region III. EaseCert digitizes document requests, appointment scheduling, and administrative workflows, providing a centralized platform that makes regional issuance processes more organized and efficient.",
     problem:
       "Document requests and appointment processes involved multiple manual steps, making it difficult for applicants and personnel to efficiently manage requests and schedules. There was also a need for a centralized system that could organize document issuance workflows while providing better visibility for administrative personnel. EaseCert was developed to address these challenges within the context of BJMP Region III.",
     role: "Lead Developer · Project Manager · Capstone Leader — led the development and overall execution of EaseCert as the capstone leader. Responsible for coordinating the project, translating requirements into system features, overseeing the development workflow, and serving as the primary developer building the full-stack application.",
@@ -92,7 +92,7 @@ export const projects: Project[] = [
     ],
     results: [
       { label: "deliverable", value: "capstone project" },
-      { label: "client context", value: "BJMP Region III" },
+      { label: "adoption", value: "all of BJMP Region III" },
       {
         label: "coverage",
         value: "documents + appointments + RBAC",

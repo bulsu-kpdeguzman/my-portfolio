@@ -24,11 +24,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.fullName} | Full-Stack Developer`,
+    default: `${site.fullName} — AI Software Engineer`,
     template: `%s | ${site.fullName}`,
   },
   description: site.description,
-  applicationName: `${site.fullName} Portfolio`,
+  applicationName: site.fullName,
   authors: [{ name: site.fullName, url: site.url }],
   creator: site.fullName,
   publisher: site.fullName,
@@ -66,7 +66,7 @@ export default function RootLayout({
         url: site.url,
         image: `${site.url}/opengraph-image`,
         email: `mailto:${site.email}`,
-        jobTitle: "Full-Stack Developer",
+        jobTitle: "AI Software Engineer",
         description: site.description,
         address: {
           "@type": "PostalAddress",
@@ -113,7 +113,8 @@ export default function RootLayout({
         "@type": "WebSite",
         "@id": `${site.url}/#website`,
         url: site.url,
-        name: `${site.fullName} Portfolio`,
+        name: site.fullName,
+        alternateName: `${site.fullName} Portfolio`,
         description: site.description,
         inLanguage: "en-PH",
         author: { "@id": `${site.url}/#person` },

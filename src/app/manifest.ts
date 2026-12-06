@@ -3,7 +3,7 @@ import { site } from "@/data/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${site.fullName} | Full-Stack Developer`,
+    name: `${site.fullName} — AI Software Engineer`,
     short_name: site.name,
     description: site.description,
     start_url: "/",

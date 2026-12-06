@@ -36,7 +36,7 @@ export function GET() {
 
 > ${site.description}
 
-${site.fullName} is a BSIT student at ${site.university}, graduating ${site.graduation}, and a full-stack developer focused on backend architecture, business logic, AI applications, and practical user workflows.
+${site.fullName} is a BSIT student at ${site.university}, graduating ${site.graduation}, and an AI software engineer and full-stack developer focused on backend architecture, business logic, AI/RAG applications, and practical user workflows.
 
 ## Primary pages
 

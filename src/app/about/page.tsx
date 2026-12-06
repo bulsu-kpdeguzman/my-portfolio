@@ -64,7 +64,7 @@ const timeline = [
     period: "2026",
     title: "Capstone Lead — EaseCert",
     org: "BJMP Region III",
-    text: "Led and built a full-stack document issuance and appointment management system as capstone leader and primary developer.",
+    text: "Led and built a full-stack document issuance and appointment management system as capstone leader and primary developer — now utilized across the whole BJMP Region III.",
   },
   {
     period: "2026",

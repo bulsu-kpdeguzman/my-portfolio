@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { site } from "@/data/site";
 
-export const alt = `${site.fullName} — Full-Stack Developer`;
+export const alt = `${site.fullName} — AI Software Engineer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
             {site.fullName}
           </div>
           <div style={{ display: "flex", color: "#a1a1aa", fontSize: 32 }}>
-            Full-Stack Developer · Systems Architect · AI Applications
+            AI Software Engineer · Full-Stack Developer
           </div>
         </div>
         <div

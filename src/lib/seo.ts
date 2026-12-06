@@ -16,11 +16,11 @@ export function createPageMetadata({
   path,
   keywords = [],
   ogImage = "/opengraph-image",
-  ogAlt = `${site.fullName} — Full-Stack Developer`,
+  ogAlt = `${site.fullName} — AI Software Engineer`,
 }: PageMetadataOptions): Metadata {
   const socialTitle = title
     ? `${title} | ${site.fullName}`
-    : `${site.fullName} | Full-Stack Developer`;
+    : `${site.fullName} — AI Software Engineer`;
 
   return {
     ...(title ? { title } : {}),

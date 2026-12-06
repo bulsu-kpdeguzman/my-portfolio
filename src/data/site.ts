@@ -2,10 +2,10 @@ export const site = {
   name: "Kenjie",
   fullName: "Kenjie P. De Guzman",
   handle: "kenjie",
-  tagline: "BSIT Student · Full-Stack Developer",
-  role: "Full-stack developer and systems architect — business logic first.",
+  tagline: "BSIT Student · AI Software Engineer · Full-Stack Developer",
+  role: "AI software engineer and full-stack systems architect — business logic first.",
   description:
-    "Kenjie P. De Guzman is a full-stack developer and BSIT student building backend systems, web and mobile apps, AI workflows, and DevOps pipelines.",
+    "Kenjie P. De Guzman is an AI software engineer and full-stack developer in Pampanga building backend systems, web and mobile apps, RAG workflows, and DevOps pipelines.",
   url: "https://kenjie.is-a.dev",
   email: "kenjie.deguzman.bsit@gmail.com",
   location: "Candaba, Pampanga, Philippines",
@@ -15,10 +15,12 @@ export const site = {
   degree:
     "Bachelor of Science in Information Technology, Web and Mobile Application Development",
   graduation: "May 2027",
-  updatedAt: "2026-11-26",
+  updatedAt: "2026-12-06",
   keywords: [
     "Kenjie P. De Guzman",
     "Kenjie De Guzman",
+    "AI software engineer",
+    "AI engineer",
     "full-stack developer",
     "software developer",
     "systems architect",
