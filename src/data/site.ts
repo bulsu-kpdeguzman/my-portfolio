@@ -15,7 +15,7 @@ export const site = {
   degree:
     "Bachelor of Science in Information Technology, Web and Mobile Application Development",
   graduation: "May 2027",
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-07T17:16:00+08:00",
   keywords: [
     "Kenjie P. De Guzman",
     "Kenjie De Guzman",

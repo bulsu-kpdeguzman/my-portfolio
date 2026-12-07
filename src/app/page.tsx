@@ -36,7 +36,9 @@ export default function Home() {
     "@id": `${site.url}/#profilepage`,
     url: site.url,
     name: `${site.fullName} — AI Software Engineer`,
-    dateModified: site.updatedAt,
+    dateModified: site.updatedAt.includes("T")
+      ? site.updatedAt
+      : `${site.updatedAt}T00:00:00+08:00`,
     mainEntity: { "@id": `${site.url}/#person` },
   };
 
